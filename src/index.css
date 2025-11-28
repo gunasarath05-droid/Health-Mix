@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.estonia-regular {
+  font-family: "Estonia", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.myGreen {
+  color: #008E38;
+}
+
+.myGreenBg {
+  background-color: #008E38;
+}
+
+.footerBg {
+  background-color: #101828;
+}
+
+.lightBg {
+  background-color: #DBFCE7 ;
+}
+
+
+
+
